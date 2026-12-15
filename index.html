@@ -137,7 +137,7 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
 <h3>Experience</h3>
 <p class="xs">3 years in automotive<small>Before moving into content creation</small></p>
 <div><span class="k">Team leader</span><b>Jaguar Land Rover Egypt</b><small>Automotive industry</small></div>
-<div><span class="k">Team leader</span><b>BMW Egypt</b><small>Automotive industry</small></div>
+<div><span class="k">Team leader</span><b>BMW<br>Egypt</b><small>Automotive industry</small></div>
 </div>
 <figure class="p2 rv" style="margin:0"><div class="bx"><img src="img/me-grad.jpg" alt="Kareem in cap and gown receiving his diploma on stage at his graduation ceremony" loading="lazy"></div><figcaption>Graduation day, American University of Sharjah.</figcaption></figure>
 <div class="appr rv">
@@ -412,7 +412,7 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==
 let sx=0;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50){ci+=d<0?1:-1;show()}});
 // two-tone name: light where it crosses the photo
 const nm=document.getElementById('nm'),hp=document.querySelector('.hero .ph');
-const cut=()=>{const h=nm.getBoundingClientRect(),p=hp.getBoundingClientRect(),m=innerWidth<=860;const t=Math.max(0,p.top-h.top),r=Math.max(0,h.right-p.right),b=Math.max(0,h.bottom-p.bottom),l=Math.max(0,p.left-h.left);nm.style.setProperty('--clip',`inset(${t}px ${r}px ${b}px ${l}px${m?' round 0 0 32px 32px':''})`)};
+const cut=()=>{const h=nm.getBoundingClientRect(),p=hp.getBoundingClientRect();const t=Math.max(0,p.top-h.top),r=Math.max(0,h.right-p.right),b=Math.max(0,h.bottom-p.bottom),l=Math.max(0,p.left-h.left);nm.style.setProperty('--clip',`inset(${t}px ${r}px ${b}px ${l}px)`)};
 cut();addEventListener('resize',cut);addEventListener('load',cut);document.fonts&&document.fonts.ready.then(cut);
 // nav + reveal
 const nav=document.getElementById('nav');const onS=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
